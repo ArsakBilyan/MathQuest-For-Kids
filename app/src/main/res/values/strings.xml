@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MathSpark</string>
+    <string name="hub_title">MathSpark</string>
+    <string name="hub_subtitle">Tactile Practice Arcade</string>
+    <string name="hub_hero_cd">MathSpark colorful floating math blocks illustration</string>
+    <string name="quick_mix_cta">Quick Mix</string>
+    <string name="voice_coach_title">Voice Coach</string>
+    <string name="voice_coach_subtitle">Talk live with Sparky for oral quizzes &amp; math tricks</string>
+    <string name="voice_coach_start">Start Voice Chat</string>
+    <string name="voice_coach_connecting">Connecting to Sparky…</string>
+    <string name="voice_coach_live">Listening &amp; Speaking Live</string>
+    <string name="voice_coach_muted">Microphone Muted</string>
+    <string name="voice_coach_end">End Chat</string>
+    <string name="voice_coach_mic_title">Microphone Access Needed</string>
+    <string name="voice_coach_mic_body">Allow microphone access so Sparky can hear your answers and coach you out loud in real time.</string>
+    <string name="voice_coach_mic_grant">Enable Microphone</string>
+    <string name="section_practice_setup">Practice Setup</string>
+    <string name="section_mini_games">Mini-Games</string>
+    <string name="timed_rush">Timed Rush</string>
+    <string name="zen_practice">Zen Practice</string>
+    <string name="play_again">Play Again</string>
+    <string name="back_to_hub">Back to Hub</string>
+    <string name="ask_voice_coach">Ask Voice Coach</string>
+</resources>

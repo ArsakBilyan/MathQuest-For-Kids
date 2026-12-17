@@ -1,0 +1,6 @@
+{
+  "name": "MathSpark",
+  "description": "Interactive math practice mode with fun mini-games and live voice math coach conversations for addition, subtraction, multiplication, and division.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
